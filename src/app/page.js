@@ -1,9 +1,8 @@
 'use client'
-import { useState } from 'react'
-import ItemPalette from '../components/ItemPalette'
-import Canvas from '../components/Canvas'
-import CartButton from '../components/CartButton'
-import CartSidebar from '../components/CartSidebar'
+import { useState } from 'react';
+import ItemPalette from '../components/ItemPalette';
+import Canvas from '../components/Canvas';
+import CartSidebar from '../components/CartSidebar';
 
 const ITEMS = [
   { id: 'hat-1', type: 'head', label: 'Hat', src: '/hat.png' },
